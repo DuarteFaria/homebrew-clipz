@@ -17,5 +17,9 @@ cask "clipz" do
                    sudo: false
   end
 
-  zap trash: "~/.clipz_history.json"
+  zap trash: [
+    "~/.clipz_history.json",
+    "~/.clipz_history.json.lock",
+    "~/Library/Application Support/Clipz",
+  ]
 end
